@@ -6,7 +6,7 @@
 [![Render Pipeline](https://img.shields.io/badge/Render%20Pipeline-URP-orange.svg)](https://unity.com/srp/Universal-Render-Pipeline)
 [![Platforms](https://img.shields.io/badge/Platforms-Desktop%20%7C%20WebGL%20%7C%20Meta%20Quest-green.svg)](#-building)
 [![Git LFS](https://img.shields.io/badge/Git-LFS%20Enabled-red.svg)](https://git-lfs.github.com/)
-[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 An interactive 360-degree virtual walkthrough of the **NMIMS Hostel**, built with **Unity 6** and the **Universal Render Pipeline (URP)**. Footage was recorded with a GoPro MAX 360 camera, and the app lets users explore hostel facilities, rooms and corridors in a Street View style, on desktop, in the browser, or in a Meta Quest headset.
 
@@ -198,7 +198,7 @@ NMIMS Hostel Tour/
 ├── ProjectSettings/                 # Unity project configuration
 ├── .gitattributes                   # Git LFS and Unity merge settings
 ├── .gitignore                       # Unity ignore rules
-├── LICENSE                          # GNU Affero General Public License v3.0
+├── LICENSE                          # Apache License 2.0
 └── README.md                        # Project documentation
 ```
 
@@ -227,4 +227,20 @@ GitHub: [@aarushchaudhary](https://github.com/aarushchaudhary)
 
 ## 📜 License
 
-This project is licensed under the **GNU Affero General Public License v3.0** (AGPL-3.0). See the [LICENSE](LICENSE) file for details.
+This project is licensed under the **Apache License 2.0**. See the [LICENSE](LICENSE) file for details.
+
+```text
+Copyright 2026 Aarush Chaudhary
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+```
